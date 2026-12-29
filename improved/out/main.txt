@@ -1,0 +1,6 @@
+Main number of the chain: Overall accuracy (15 points), Copilot against Control, by sample.
+Computed from the inputs given. On made-up files these numbers are not the study's.
+novice: Copilot 9.76 (n 68), Control 6.71 (n 49), pooled 8.49, 45 percent more accurate, p 0.00
+professional: Copilot 12.14 (n 63), Control 10.34 (n 68), pooled 11.21, 17 percent more accurate, p 0.00
+novice: holding accuracy constant, 19.1 percent faster overall, bootstrap p 0.00
+professional: holding accuracy constant, 21.9 percent faster overall, bootstrap p 0.00

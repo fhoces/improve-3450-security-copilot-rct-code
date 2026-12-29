@@ -1,0 +1,11 @@
+sample	row	n_copilot	n_control	savings_percent	p
+novice	overall	63	46	19.103047	0.000000
+novice	script_analysis	68	48	-0.664991	0.967000
+novice	incident_report	68	49	12.426604	0.040000
+novice	incident_response	65	47	4.810377	0.515000
+novice	incident_summarization	66	49	6.808722	0.286000
+professional	overall	59	64	21.915200	0.000000
+professional	script_analysis	61	67	12.032337	0.004000
+professional	incident_report	63	67	19.155715	0.000000
+professional	incident_response	63	67	16.573140	0.000000
+professional	incident_summarization	59	66	21.453642	0.002000

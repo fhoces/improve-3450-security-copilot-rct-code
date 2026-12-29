@@ -1,0 +1,15 @@
+switch	default	alternatives	place in the paper (working paper of March 2024)	reason
+section_scale	five: each task scored as 5 x points earned / points possible	raw: points as in the key	p. 2 and p. 4: overall accuracy is a 15-point score made of three 5-point sections	the number of questions and their points are not printed
+blank_answer	wrong: a blank answer earns 0	drop_subject_task: a task with a blank is left out for that subject	p. 3: control users "gave up and guessed or left questions empty"	the paper counts giving up as low accuracy
+overall	sum of the three sections; a task not attempted counts 0	none (fixed)	p. 4: "15-point score, comprised of three 5-point sections"	stated in words
+guess_rule	overall: excluded when total points are lower than the expected points of guessing	any_task; none	footnote 1, p. 2: subjects who score below random guessing on the multiple-choice questions are excluded	the level of the comparison is not stated; strict "lower than"
+good_faith	drop_zero: a subject flagged 0 is dropped; blank is kept	keep	footnote 1, p. 2: the analysis is limited to subjects who made a "good-faith effort"	how good faith was judged is not stated; the code takes a flag if the records have one
+task_cell_sample	attempted: a task row uses subjects who answered at least one of its questions	all	tables on p. 2 and p. 5	the printed task means add up to more than the overall means, and the pooled column implies other Copilot shares in each row, so the task rows use other subject sets
+percent	100 x (Copilot mean / Control mean - 1)	none (fixed)	p. 5: "Copilot users were 35% more accurate"	matches the printed rounding of both tables
+pvalue_test	welch: two-sample t-test, unequal variances, two-sided	student; ols_hc1; permutation (10,000 draws)	tables on p. 2 and p. 5 ("P-val")	the test is not named
+pooled column	mean over all retained subjects of both arms	none (fixed)	tables on p. 2 and p. 5 (column "Overall")	the printed pooled values lie between the arms at a share close to one half
+speed_accuracy_point	each: predicted Control minutes at each Copilot subject's accuracy, then averaged	none (with OLS the same as at the Copilot mean)	p. 3, second of three steps: the duration Control subjects would need at the accuracy of the Copilot group	the point of prediction is not stated
+speed_overall_regressors	accuracy: the 15-point score	accuracy_content_quality	p. 3: "hold accuracy/quality constant"	which scores enter the overall row is not stated; overall minutes = sum of the four task durations
+speed task rows	the task's own 5-point section; incident summarization: the essay's content score	none (fixed in code)	p. 3 and p. 5, tables of time savings	not stated
+bootstrap_draws	2000, resampling subjects within each arm, seed 3450	any number	p. 3: "using a bootstrap to compute the level of certainty"	draws and resampling unit not stated
+bootstrap_p	two_sided: two times the smaller share of draws on either side of zero	one_sided: share of draws at or below zero	p. 3	not stated

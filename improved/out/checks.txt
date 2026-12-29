@@ -1,0 +1,237 @@
+result	check	ours	expected
+PASSED	seed 1: novices in the made-up file (paper: 149)	149	149
+PASSED	seed 1: professionals (paper: 147)	147	147
+PASSED	seed 1: analyst levels 1 to 4 (paper: 9, 28, 58, 52)	[9, 28, 58, 52]	[9, 28, 58, 52]
+PASSED	seed 1: novice overall mean Copilot (chain, independent)	9.764706	9.764706
+PASSED	seed 1: novice overall mean Control (chain, independent)	6.714286	6.714286
+PASSED	seed 1: novice overall percent (chain, independent)	45.43179	45.43179
+PASSED	seed 1: novice overall p-value (chain, independent)	0.0	0.0
+PASSED	seed 1: novice overall n Copilot (chain, independent)	68.0	68.0
+PASSED	seed 1: novice overall n Control (chain, independent)	49.0	49.0
+PASSED	seed 1: novice overall pooled (chain, independent)	8.487179	8.487179
+PASSED	seed 1: novice script_analysis mean Copilot (chain, independent)	3.318182	3.318182
+PASSED	seed 1: novice script_analysis mean Control (chain, independent)	2.404255	2.404255
+PASSED	seed 1: novice script_analysis percent (chain, independent)	38.012872	38.012872
+PASSED	seed 1: novice script_analysis p-value (chain, independent)	1.4e-05	1.4e-05
+PASSED	seed 1: novice script_analysis n Copilot (chain, independent)	66.0	66.0
+PASSED	seed 1: novice script_analysis n Control (chain, independent)	47.0	47.0
+PASSED	seed 1: novice script_analysis pooled (chain, independent)	2.938053	2.938053
+PASSED	seed 1: novice incident_report mean Copilot (chain, independent)	3.268657	3.268657
+PASSED	seed 1: novice incident_report mean Control (chain, independent)	2.439024	2.439024
+PASSED	seed 1: novice incident_report percent (chain, independent)	34.014925	34.014925
+PASSED	seed 1: novice incident_report p-value (chain, independent)	0.00108	0.00108
+PASSED	seed 1: novice incident_report n Copilot (chain, independent)	67.0	67.0
+PASSED	seed 1: novice incident_report n Control (chain, independent)	41.0	41.0
+PASSED	seed 1: novice incident_report pooled (chain, independent)	2.953704	2.953704
+PASSED	seed 1: novice incident_response mean Copilot (chain, independent)	3.323529	3.323529
+PASSED	seed 1: novice incident_response mean Control (chain, independent)	2.416667	2.416667
+PASSED	seed 1: novice incident_response percent (chain, independent)	37.525355	37.525355
+PASSED	seed 1: novice incident_response p-value (chain, independent)	4e-06	4e-06
+PASSED	seed 1: novice incident_response n Copilot (chain, independent)	68.0	68.0
+PASSED	seed 1: novice incident_response n Control (chain, independent)	48.0	48.0
+PASSED	seed 1: novice incident_response pooled (chain, independent)	2.948276	2.948276
+PASSED	seed 1: novice speed_overall savings (chain, independent)	19.103047	19.103047
+PASSED	seed 1: novice speed_script_analysis savings (chain, independent)	-0.664991	-0.664991
+PASSED	seed 1: novice speed_incident_report savings (chain, independent)	12.426604	12.426604
+PASSED	seed 1: novice speed_incident_response savings (chain, independent)	4.810377	4.810377
+PASSED	seed 1: novice speed_incident_summarization savings (chain, independent)	6.808722	6.808722
+PASSED	seed 1: professional overall mean Copilot (chain, independent)	12.142857	12.142857
+PASSED	seed 1: professional overall mean Control (chain, independent)	10.338235	10.338235
+PASSED	seed 1: professional overall percent (chain, independent)	17.455802	17.455802
+PASSED	seed 1: professional overall p-value (chain, independent)	0.0	0.0
+PASSED	seed 1: professional overall n Copilot (chain, independent)	63.0	63.0
+PASSED	seed 1: professional overall n Control (chain, independent)	68.0	68.0
+PASSED	seed 1: professional overall pooled (chain, independent)	11.206107	11.206107
+PASSED	seed 1: professional script_analysis mean Copilot (chain, independent)	4.0	4.0
+PASSED	seed 1: professional script_analysis mean Control (chain, independent)	3.602941	3.602941
+PASSED	seed 1: professional script_analysis percent (chain, independent)	11.020408	11.020408
+PASSED	seed 1: professional script_analysis p-value (chain, independent)	0.012141	0.012141
+PASSED	seed 1: professional script_analysis n Copilot (chain, independent)	63.0	63.0
+PASSED	seed 1: professional script_analysis n Control (chain, independent)	68.0	68.0
+PASSED	seed 1: professional script_analysis pooled (chain, independent)	3.793893	3.793893
+PASSED	seed 1: professional incident_report mean Copilot (chain, independent)	3.968254	3.968254
+PASSED	seed 1: professional incident_report mean Control (chain, independent)	3.292308	3.292308
+PASSED	seed 1: professional incident_report percent (chain, independent)	20.531078	20.531078
+PASSED	seed 1: professional incident_report p-value (chain, independent)	0.000239	0.000239
+PASSED	seed 1: professional incident_report n Copilot (chain, independent)	63.0	63.0
+PASSED	seed 1: professional incident_report n Control (chain, independent)	65.0	65.0
+PASSED	seed 1: professional incident_report pooled (chain, independent)	3.625	3.625
+PASSED	seed 1: professional incident_response mean Copilot (chain, independent)	4.174603	4.174603
+PASSED	seed 1: professional incident_response mean Control (chain, independent)	3.588235	3.588235
+PASSED	seed 1: professional incident_response percent (chain, independent)	16.3414	16.3414
+PASSED	seed 1: professional incident_response p-value (chain, independent)	0.000394	0.000394
+PASSED	seed 1: professional incident_response n Copilot (chain, independent)	63.0	63.0
+PASSED	seed 1: professional incident_response n Control (chain, independent)	68.0	68.0
+PASSED	seed 1: professional incident_response pooled (chain, independent)	3.870229	3.870229
+PASSED	seed 1: professional speed_overall savings (chain, independent)	21.9152	21.9152
+PASSED	seed 1: professional speed_script_analysis savings (chain, independent)	12.032337	12.032337
+PASSED	seed 1: professional speed_incident_report savings (chain, independent)	19.155715	19.155715
+PASSED	seed 1: professional speed_incident_response savings (chain, independent)	16.57314	16.57314
+PASSED	seed 1: professional speed_incident_summarization savings (chain, independent)	21.453642	21.453642
+PASSED	seed 2: novices in the made-up file (paper: 149)	149	149
+PASSED	seed 2: professionals (paper: 147)	147	147
+PASSED	seed 2: analyst levels 1 to 4 (paper: 9, 28, 58, 52)	[9, 28, 58, 52]	[9, 28, 58, 52]
+PASSED	seed 2: novice overall mean Copilot (chain, independent)	10.260274	10.260274
+PASSED	seed 2: novice overall mean Control (chain, independent)	6.603774	6.603774
+PASSED	seed 2: novice overall percent (chain, independent)	55.369863	55.369863
+PASSED	seed 2: novice overall p-value (chain, independent)	0.0	0.0
+PASSED	seed 2: novice overall n Copilot (chain, independent)	73.0	73.0
+PASSED	seed 2: novice overall n Control (chain, independent)	53.0	53.0
+PASSED	seed 2: novice overall pooled (chain, independent)	8.722222	8.722222
+PASSED	seed 2: novice script_analysis mean Copilot (chain, independent)	3.333333	3.333333
+PASSED	seed 2: novice script_analysis mean Control (chain, independent)	2.529412	2.529412
+PASSED	seed 2: novice script_analysis percent (chain, independent)	31.782946	31.782946
+PASSED	seed 2: novice script_analysis p-value (chain, independent)	0.00021	0.00021
+PASSED	seed 2: novice script_analysis n Copilot (chain, independent)	72.0	72.0
+PASSED	seed 2: novice script_analysis n Control (chain, independent)	51.0	51.0
+PASSED	seed 2: novice script_analysis pooled (chain, independent)	3.0	3.0
+PASSED	seed 2: novice incident_report mean Copilot (chain, independent)	3.507042	3.507042
+PASSED	seed 2: novice incident_report mean Control (chain, independent)	2.058824	2.058824
+PASSED	seed 2: novice incident_report percent (chain, independent)	70.342052	70.342052
+PASSED	seed 2: novice incident_report p-value (chain, independent)	0.0	0.0
+PASSED	seed 2: novice incident_report n Copilot (chain, independent)	71.0	71.0
+PASSED	seed 2: novice incident_report n Control (chain, independent)	51.0	51.0
+PASSED	seed 2: novice incident_report pooled (chain, independent)	2.901639	2.901639
+PASSED	seed 2: novice incident_response mean Copilot (chain, independent)	3.561644	3.561644
+PASSED	seed 2: novice incident_response mean Control (chain, independent)	2.416667	2.416667
+PASSED	seed 2: novice incident_response percent (chain, independent)	47.378366	47.378366
+PASSED	seed 2: novice incident_response p-value (chain, independent)	0.0	0.0
+PASSED	seed 2: novice incident_response n Copilot (chain, independent)	73.0	73.0
+PASSED	seed 2: novice incident_response n Control (chain, independent)	48.0	48.0
+PASSED	seed 2: novice incident_response pooled (chain, independent)	3.107438	3.107438
+PASSED	seed 2: novice speed_overall savings (chain, independent)	19.768723	19.768723
+PASSED	seed 2: novice speed_script_analysis savings (chain, independent)	14.428885	14.428885
+PASSED	seed 2: novice speed_incident_report savings (chain, independent)	11.54033	11.54033
+PASSED	seed 2: novice speed_incident_response savings (chain, independent)	-0.880515	-0.880515
+PASSED	seed 2: novice speed_incident_summarization savings (chain, independent)	1.65135	1.65135
+PASSED	seed 2: professional overall mean Copilot (chain, independent)	12.222222	12.222222
+PASSED	seed 2: professional overall mean Control (chain, independent)	10.184615	10.184615
+PASSED	seed 2: professional overall percent (chain, independent)	20.006714	20.006714
+PASSED	seed 2: professional overall p-value (chain, independent)	0.0	0.0
+PASSED	seed 2: professional overall n Copilot (chain, independent)	63.0	63.0
+PASSED	seed 2: professional overall n Control (chain, independent)	65.0	65.0
+PASSED	seed 2: professional overall pooled (chain, independent)	11.1875	11.1875
+PASSED	seed 2: professional script_analysis mean Copilot (chain, independent)	4.126984	4.126984
+PASSED	seed 2: professional script_analysis mean Control (chain, independent)	3.415385	3.415385
+PASSED	seed 2: professional script_analysis percent (chain, independent)	20.835121	20.835121
+PASSED	seed 2: professional script_analysis p-value (chain, independent)	3e-05	3e-05
+PASSED	seed 2: professional script_analysis n Copilot (chain, independent)	63.0	63.0
+PASSED	seed 2: professional script_analysis n Control (chain, independent)	65.0	65.0
+PASSED	seed 2: professional script_analysis pooled (chain, independent)	3.765625	3.765625
+PASSED	seed 2: professional incident_report mean Copilot (chain, independent)	4.145161	4.145161
+PASSED	seed 2: professional incident_report mean Control (chain, independent)	3.476923	3.476923
+PASSED	seed 2: professional incident_report percent (chain, independent)	19.219241	19.219241
+PASSED	seed 2: professional incident_report p-value (chain, independent)	3.6e-05	3.6e-05
+PASSED	seed 2: professional incident_report n Copilot (chain, independent)	62.0	62.0
+PASSED	seed 2: professional incident_report n Control (chain, independent)	65.0	65.0
+PASSED	seed 2: professional incident_report pooled (chain, independent)	3.80315	3.80315
+PASSED	seed 2: professional incident_response mean Copilot (chain, independent)	4.147541	4.147541
+PASSED	seed 2: professional incident_response mean Control (chain, independent)	3.34375	3.34375
+PASSED	seed 2: professional incident_response percent (chain, independent)	24.038609	24.038609
+PASSED	seed 2: professional incident_response p-value (chain, independent)	9e-06	9e-06
+PASSED	seed 2: professional incident_response n Copilot (chain, independent)	61.0	61.0
+PASSED	seed 2: professional incident_response n Control (chain, independent)	64.0	64.0
+PASSED	seed 2: professional incident_response pooled (chain, independent)	3.736	3.736
+PASSED	seed 2: professional speed_overall savings (chain, independent)	23.041718	23.041718
+PASSED	seed 2: professional speed_script_analysis savings (chain, independent)	13.865825	13.865825
+PASSED	seed 2: professional speed_incident_report savings (chain, independent)	23.527847	23.527847
+PASSED	seed 2: professional speed_incident_response savings (chain, independent)	19.916048	19.916048
+PASSED	seed 2: professional speed_incident_summarization savings (chain, independent)	19.379506	19.379506
+PASSED	seed 3: novices in the made-up file (paper: 149)	149	149
+PASSED	seed 3: professionals (paper: 147)	147	147
+PASSED	seed 3: analyst levels 1 to 4 (paper: 9, 28, 58, 52)	[9, 28, 58, 52]	[9, 28, 58, 52]
+PASSED	seed 3: novice overall mean Copilot (chain, independent)	9.912935	9.912935
+PASSED	seed 3: novice overall mean Control (chain, independent)	6.854167	6.854167
+PASSED	seed 3: novice overall percent (chain, independent)	44.626412	44.626412
+PASSED	seed 3: novice overall p-value (chain, independent)	0.0	0.0
+PASSED	seed 3: novice overall n Copilot (chain, independent)	67.0	67.0
+PASSED	seed 3: novice overall n Control (chain, independent)	40.0	40.0
+PASSED	seed 3: novice overall pooled (chain, independent)	8.76947	8.76947
+PASSED	seed 3: novice script_analysis mean Copilot (chain, independent)	3.145161	3.145161
+PASSED	seed 3: novice script_analysis mean Control (chain, independent)	1.891892	1.891892
+PASSED	seed 3: novice script_analysis percent (chain, independent)	66.24424	66.24424
+PASSED	seed 3: novice script_analysis p-value (chain, independent)	2.2e-05	2.2e-05
+PASSED	seed 3: novice script_analysis n Copilot (chain, independent)	62.0	62.0
+PASSED	seed 3: novice script_analysis n Control (chain, independent)	37.0	37.0
+PASSED	seed 3: novice script_analysis pooled (chain, independent)	2.676768	2.676768
+PASSED	seed 3: novice incident_report mean Copilot (chain, independent)	3.358586	3.358586
+PASSED	seed 3: novice incident_report mean Control (chain, independent)	2.280702	2.280702
+PASSED	seed 3: novice incident_report percent (chain, independent)	47.261072	47.261072
+PASSED	seed 3: novice incident_report p-value (chain, independent)	0.0	0.0
+PASSED	seed 3: novice incident_report n Copilot (chain, independent)	66.0	66.0
+PASSED	seed 3: novice incident_report n Control (chain, independent)	38.0	38.0
+PASSED	seed 3: novice incident_report pooled (chain, independent)	2.964744	2.964744
+PASSED	seed 3: novice incident_response mean Copilot (chain, independent)	3.75	3.75
+PASSED	seed 3: novice incident_response mean Control (chain, independent)	2.9375	2.9375
+PASSED	seed 3: novice incident_response percent (chain, independent)	27.659574	27.659574
+PASSED	seed 3: novice incident_response p-value (chain, independent)	0.00011	0.00011
+PASSED	seed 3: novice incident_response n Copilot (chain, independent)	66.0	66.0
+PASSED	seed 3: novice incident_response n Control (chain, independent)	40.0	40.0
+PASSED	seed 3: novice incident_response pooled (chain, independent)	3.443396	3.443396
+PASSED	seed 3: novice speed_overall savings (chain, independent)	16.439246	16.439246
+PASSED	seed 3: novice speed_script_analysis savings (chain, independent)	10.768864	10.768864
+PASSED	seed 3: novice speed_incident_report savings (chain, independent)	4.437678	4.437678
+PASSED	seed 3: novice speed_incident_response savings (chain, independent)	8.658561	8.658561
+PASSED	seed 3: novice speed_incident_summarization savings (chain, independent)	11.005946	11.005946
+PASSED	seed 3: professional overall mean Copilot (chain, independent)	12.615385	12.615385
+PASSED	seed 3: professional overall mean Control (chain, independent)	10.738636	10.738636
+PASSED	seed 3: professional overall percent (chain, independent)	17.476597	17.476597
+PASSED	seed 3: professional overall p-value (chain, independent)	0.0	0.0
+PASSED	seed 3: professional overall n Copilot (chain, independent)	65.0	65.0
+PASSED	seed 3: professional overall n Control (chain, independent)	66.0	66.0
+PASSED	seed 3: professional overall pooled (chain, independent)	11.669847	11.669847
+PASSED	seed 3: professional script_analysis mean Copilot (chain, independent)	4.269231	4.269231
+PASSED	seed 3: professional script_analysis mean Control (chain, independent)	3.503788	3.503788
+PASSED	seed 3: professional script_analysis percent (chain, independent)	21.846154	21.846154
+PASSED	seed 3: professional script_analysis p-value (chain, independent)	9.9e-05	9.9e-05
+PASSED	seed 3: professional script_analysis n Copilot (chain, independent)	65.0	65.0
+PASSED	seed 3: professional script_analysis n Control (chain, independent)	66.0	66.0
+PASSED	seed 3: professional script_analysis pooled (chain, independent)	3.883588	3.883588
+PASSED	seed 3: professional incident_report mean Copilot (chain, independent)	4.101562	4.101562
+PASSED	seed 3: professional incident_report mean Control (chain, independent)	3.576923	3.576923
+PASSED	seed 3: professional incident_report percent (chain, independent)	14.667339	14.667339
+PASSED	seed 3: professional incident_report p-value (chain, independent)	0.001201	0.001201
+PASSED	seed 3: professional incident_report n Copilot (chain, independent)	64.0	64.0
+PASSED	seed 3: professional incident_report n Control (chain, independent)	65.0	65.0
+PASSED	seed 3: professional incident_report pooled (chain, independent)	3.837209	3.837209
+PASSED	seed 3: professional incident_response mean Copilot (chain, independent)	4.307692	4.307692
+PASSED	seed 3: professional incident_response mean Control (chain, independent)	3.769231	3.769231
+PASSED	seed 3: professional incident_response percent (chain, independent)	14.285714	14.285714
+PASSED	seed 3: professional incident_response p-value (chain, independent)	0.001938	0.001938
+PASSED	seed 3: professional incident_response n Copilot (chain, independent)	65.0	65.0
+PASSED	seed 3: professional incident_response n Control (chain, independent)	65.0	65.0
+PASSED	seed 3: professional incident_response pooled (chain, independent)	4.038462	4.038462
+PASSED	seed 3: professional speed_overall savings (chain, independent)	21.511601	21.511601
+PASSED	seed 3: professional speed_script_analysis savings (chain, independent)	12.087494	12.087494
+PASSED	seed 3: professional speed_incident_report savings (chain, independent)	18.004935	18.004935
+PASSED	seed 3: professional speed_incident_response savings (chain, independent)	14.138301	14.138301
+PASSED	seed 3: professional speed_incident_summarization savings (chain, independent)	24.293232	24.293232
+PASSED	run_all.py exits cleanly on seed 1	0	0
+PASSED	missing key.csv stops the run	True	True
+PASSED	percent step on printed means rounds to the printed percent, novice (9.67 / 7.15)	35.24	35.0
+NOTE	4 percent band around the printed percent, novice: 35.24 against 35.0 (inside; see log/frozen.txt, addition of 28 December)		
+PASSED	percent step on printed means rounds to the printed percent, professional (9.74 / 9.07)	7.39	7.0
+NOTE	4 percent band around the printed percent, professional: 7.39 against 7.0 (outside; see log/frozen.txt, addition of 28 December)		
+PASSED	alternative switch section_scale = raw runs on seed 1	True	True
+NOTE	blank_answer = drop_subject_task: an overall row is blank (an arm has fewer than two subjects left)		
+PASSED	alternative switch blank_answer = drop_subject_task runs on seed 1	True	True
+PASSED	alternative switch guess_rule = any_task runs on seed 1	True	True
+PASSED	alternative switch good_faith = keep runs on seed 1	True	True
+PASSED	alternative switch task_cell_sample = all runs on seed 1	True	True
+PASSED	alternative switch pvalue_test = student runs on seed 1	True	True
+PASSED	alternative switch pvalue_test = ols_hc1 runs on seed 1	True	True
+PASSED	alternative switch pvalue_test = permutation runs on seed 1	True	True
+PASSED	alternative switch speed_overall_regressors = accuracy_content_quality runs on seed 1	True	True
+PASSED	alternative switch bootstrap_p = one_sided runs on seed 1	True	True
+PASSED	P1a wrong filter: guessing rule reversed: caught (failed checks)	198	>0
+PASSED	P1b wrong filter: guessing rule not applied: caught (failed checks)	184	>0
+PASSED	P2 wrong merge key: answers matched on question number alone: caught (failed checks)	195	>0
+PASSED	P3a wrong aggregation: overall as the mean of the sections: caught (failed checks)	18	>0
+PASSED	P3b wrong aggregation: blank answers dropped instead of counted wrong: caught (failed checks)	186	>0
+PASSED	P4 wrong arm: percent as Control over Copilot: caught (failed checks)	27	>0
+PASSED	P5 speed regression fitted on both arms: caught (failed checks)	30	>0
+PASSED	P6 wrong aggregation: pooled column as the mean of the two arm means: caught (failed checks)	23	>0
+PASSED	P7 wrong filter: guessing rule as lower or equal: caught (failed checks)	56	>0
+PASSED	P8 wrong aggregation: section as raw points, not rescaled to 5: caught (failed checks)	28	>0
+
+ALL PASSED: True (231 passed, 0 failed)

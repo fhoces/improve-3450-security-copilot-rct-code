@@ -1,0 +1,15 @@
+{
+  "_about": "Every choice the paper leaves open. Places refer to the March 2024 working paper (SSRN 4648700). See out/choices.tsv.",
+  "section_scale": "five",
+  "blank_answer": "wrong",
+  "guess_rule": "overall",
+  "good_faith": "drop_zero",
+  "task_cell_sample": "attempted",
+  "pvalue_test": "welch",
+  "permutation_draws": 10000,
+  "speed_accuracy_point": "each",
+  "speed_overall_regressors": "accuracy",
+  "bootstrap_draws": 2000,
+  "bootstrap_p": "two_sided",
+  "seed": 3450
+}
