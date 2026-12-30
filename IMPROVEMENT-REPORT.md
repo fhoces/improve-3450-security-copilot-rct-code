@@ -5,8 +5,8 @@
 | Study | Randomized Controlled Trial(s) for Microsoft (Security) Copilot / Copilot for Security |
 | Authors | Ben Edelman, James Bono, Sida Peng, Roberto Rodriguez and Sandra Ho, 2023 to 2024 |
 | Version used | Working paper of March 2024 (SSRN 4648700, https://ssrn.com/abstract=4648700), read with the whitepaper of January 2024; both print the same accuracy tables. The study's page: https://www.benedelman.org/randomized-controlled-trial-for-microsoft-security-copilot/ |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code for the chain from the trial's records to the accuracy tables and the speed tables, written from the paper; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code for the chain from the trial's records to the accuracy tables and the speed tables, written from the paper; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.71 dollars at API list prices: 2.34 for the searches, the code and its checks and 2.37 for the second check and this repository |
